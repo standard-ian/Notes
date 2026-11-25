@@ -89,3 +89,4 @@ Converter must be sized at the full rated power of the grid - LARGE!
 By only controlling the slip frequency, the converter only has to be rated at a fraction of the rated power of the grid
 We only need to control the difference in power relative to the rated value
 # Class 15
+## 
